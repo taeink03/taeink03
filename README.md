@@ -46,9 +46,9 @@ status:      LONG curiosity | SHORT p-hacking
 
 | Strategy | Thesis | Stack |
 |:--|:--|:--|
-| **[quantsim](https://github.com/taeink03/quantsim)**<br><sub>US equity backtesting & paper-trading engine</sub> | One strategy codebase for backtest, replay and Alpaca paper trading. Replay matches the backtest to the decimal over 259 trading days. Realistic execution: next-day fills, spread + impact slippage, fees, volume caps. Walk-forward validation, **Deflated Sharpe Ratio**, risk limits. | `Python` `Alpaca API` `pytest` |
-| **SwarmStill**<br><sub>Apart Research Swarm Alignment Hackathon</sub> | Test environment that reproduces larger-model behaviors in Qwen3-4B agent teams. 35 scored tests across collusion, constraint retention, false-belief spread and instruction decay. | `Python` `Qwen3-4B` `multi-agent` |
-| **Boiler Navigation**<br><sub>Purdue shade-aware routing</sub> | 1,000+ labeled shade observations → 3-class model (0.83 macro F1, 81% full-shade recall). Routing cuts sun exposure 38% for +7% walking distance. | `scikit-learn` `NetworkX` `GeoPandas` |
+| **[quantsim](https://github.com/taeink03/quant-sim)**<br><sub>US equity backtesting & paper-trading engine</sub> | One strategy codebase for backtest, replay and Alpaca paper trading. Replay matches the backtest to the decimal over 259 trading days. Realistic execution: next-day fills, spread + impact slippage, fees, volume caps. Walk-forward validation, **Deflated Sharpe Ratio**, risk limits. | `Python` `Alpaca API` `pytest` |
+| **[SwarmStill](https://github.com/taeink03/swarmstill)**<br><sub>Apart Research Swarm Alignment Hackathon</sub> | Test environment that reproduces larger-model behaviors in Qwen3-4B agent teams. 35 scored tests across collusion, constraint retention, false-belief spread and instruction decay. | `Python` `Qwen3-4B` `multi-agent` |
+| **[Boiler Navigation](https://github.com/taeink03/purdue-shade-nav)**<br><sub>Purdue shade-aware routing</sub> | 1,000+ labeled shade observations → 3-class model (0.83 macro F1, 81% full-shade recall). Routing cuts sun exposure 38% for +7% walking distance. | `scikit-learn` `NetworkX` `GeoPandas` |
 | **Prediction competitions**<br><sub>2021 – present</sub> | Top 3% in 6 Kaggle + 2 DACON competitions, incl. SF Crime Classification and Walmart Price Prediction. | `Python` `pandas` `ML` |
 
 ---
